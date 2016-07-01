@@ -1,5 +1,5 @@
 List of all nintendo owned IPs:
-Arcade
+[column]Arcade
 -Sheriff (1979)
 -Hellfire (1980)
 -Game & Watch (1981)
@@ -7,6 +7,7 @@ Arcade
 -Sky Skipper (1981)
 -Mario Bros. (1983)
 -Punch-Out!! (1984)
+[/column]
 NES
 -Duck Hunt (1984)
 -Devil World (1984)
